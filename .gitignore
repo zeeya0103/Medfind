@@ -1,0 +1,5 @@
+medfind.db
+ranking_model.joblib
+__pycache__/
+venv/
+.env
